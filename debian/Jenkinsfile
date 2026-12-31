@@ -5,6 +5,7 @@
 String[] distributions = [
 			'ubuntu:jammy',
 			'debian:forky',
+			'ubuntu:resolute',
 ]
 
 String vendor = 'vitexsoftware'
